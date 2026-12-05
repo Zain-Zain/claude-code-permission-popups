@@ -27,3 +27,5 @@ uninstall the hook from the menu, then:
 
 make uninstall
 
+credits
+me (and CLAUDE)
